@@ -1,3 +1,7 @@
+[![make.fun competition](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun repo rank](https://make.fun/badge/rank/wangxizheng23/makefun-racing-20261203.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun repo reward](https://make.fun/badge/reward/wangxizheng23/makefun-racing-20261203.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+
 # Sunset Speedway
 
 A tiny original top-down racing game, built for make.fun's
